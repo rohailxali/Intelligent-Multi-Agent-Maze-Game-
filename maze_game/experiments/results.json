@@ -1,0 +1,83 @@
+{
+    "experiments": {
+        "minimax_vs_alphabeta": [
+            {
+                "turn": 1,
+                "mm_nodes": 14,
+                "ab_nodes": 13,
+                "saved": 1,
+                "speedup": 1.0769230769230769
+            },
+            {
+                "turn": 2,
+                "mm_nodes": 14,
+                "ab_nodes": 14,
+                "saved": 0,
+                "speedup": 1.0
+            },
+            {
+                "turn": 3,
+                "mm_nodes": 8,
+                "ab_nodes": 8,
+                "saved": 0,
+                "speedup": 1.0
+            }
+        ],
+        "astar_vs_ucs": [
+            {
+                "turn": 1,
+                "astar_nodes": 201,
+                "ucs_nodes": 201,
+                "astar_time": 0.5757000035373494,
+                "ucs_time": 0.49900000158231705,
+                "path_len": 0
+            },
+            {
+                "turn": 2,
+                "astar_nodes": 201,
+                "ucs_nodes": 201,
+                "astar_time": 0.6390000053215772,
+                "ucs_time": 0.5538999976124614,
+                "path_len": 0
+            },
+            {
+                "turn": 3,
+                "astar_nodes": 201,
+                "ucs_nodes": 201,
+                "astar_time": 0.53779999143444,
+                "ucs_time": 0.484200005303137,
+                "path_len": 0
+            }
+        ],
+        "csp_vs_random": {
+            "csp": {
+                "time": 6.71689999580849,
+                "violations": 0
+            },
+            "random": {
+                "time": 0.09259999205823988,
+                "violations": 1
+            }
+        },
+        "maze_generation": [
+            {
+                "algorithm": "DFS",
+                "avg_time_ms": 0.6845800002338365,
+                "avg_dead_ends": 11.2,
+                "avg_longest_corridor": 14.2
+            },
+            {
+                "algorithm": "BFS",
+                "avg_time_ms": 0.37779999838676304,
+                "avg_dead_ends": 13.4,
+                "avg_longest_corridor": 19.0
+            },
+            {
+                "algorithm": "PRIM",
+                "avg_time_ms": 0.5202400003327057,
+                "avg_dead_ends": 32.8,
+                "avg_longest_corridor": 18.6
+            }
+        ]
+    }
+}
